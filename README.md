@@ -10,3 +10,5 @@ Google Sheets API Operations
 - Create a `Service Account` and add a Key of type `JSON` (A json file will be downloaded).
 - Rename the download file to `keys.json` and move it to the main project folder.
 - Install all dependencies from requirements file `pipenv install -r requirements.txt`
+
+_Last worked on in May 2022._
